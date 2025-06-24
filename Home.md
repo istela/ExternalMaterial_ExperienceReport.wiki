@@ -1,1 +1,1 @@
-Welcome to the External Material of the Teaching Business Processes Modeling Experience Report
+Welcome to the External Material of the Experience Report regarding Teaching Business Processes Modeling
